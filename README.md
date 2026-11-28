@@ -18,10 +18,22 @@ This project uses a Convolutional Neural Network (CNN) to recognize handwritten 
 - Matplotlib
 - Convolutional Neural Network (CNN)
 
+### Project Workflow
+1. Import the required libraries.
+2. Load the MNIST dataset.
+3. Visualize handwritten digit images.
+4. Normalize the image data.
+5. Reshape the images.
+6. Build the CNN model.
+7. Compile the model.
+8. Train the model.
+9. Evaluate the model.
+10. Predict handwritten digits
+
 ### Model Performance
 Test Accuracy: 98.67%
 
-## How It Works
+### How It Works
 The CNN model learns patterns and features from handwritten digit images during training. It then predicts the digit shown in a new image.
 
 ### Project Type
