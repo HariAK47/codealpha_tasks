@@ -1,6 +1,6 @@
 # CodeAlpha Internship Tasks
 
-## Task 3: Handwritten Digit Recognition Using CNN
+## Task 3: Handwritten Digit Recognition Using CNN and MNIST
 
 ### Project Overview
 This project uses a Convolutional Neural Network (CNN) to recognize handwritten digits from 0 to 9 using the MNIST dataset.
@@ -21,8 +21,11 @@ This project uses a Convolutional Neural Network (CNN) to recognize handwritten 
 ### Model Performance
 Test Accuracy: 98.67%
 
+## How It Works
+The CNN model learns patterns and features from handwritten digit images during training. It then predicts the digit shown in a new image.
+
 ### Project Type
 CodeAlpha Machine Learning Internship - Task 3: Handwritten Character Recognition
 
 ### Author
-Hari Akilesh M Internship – Task 3
+Hari Akilesh M 
